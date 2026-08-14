@@ -33,6 +33,9 @@
   <ItemGroup>
     <Resource Remove="Pages\ContextMenuScopePage.xaml" />
   </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Models\" />
+  </ItemGroup>
 
   <!--
     Defining the "HasPackageAndPublishMenuAddedByProject" property here allows the Solution

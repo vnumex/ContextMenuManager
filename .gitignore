@@ -4,6 +4,5 @@ obj/
 AppPackages/
 *.user
 *.suo
-/.idea/
-/.vs/
-/.vscode/
+.idea/
+.vscode/
